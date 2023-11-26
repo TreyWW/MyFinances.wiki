@@ -16,3 +16,8 @@ python manage.py createsuperuser
 ```
 > Note: The username can be anything, and the email is the email that you login with.
 
+
+### Run tests
+```bash
+python manage.py test
+```
