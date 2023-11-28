@@ -6,7 +6,12 @@
 cp .env.sample .env
 ```
 
-3. Run the server with
+3. Install dependencies (it is suggested to use a virtual environment (VENV) for this)
+```bash
+pip install -r requirements.txt 
+```
+
+4. Run the server with
 
 ```bash
 python manage.py runserver
