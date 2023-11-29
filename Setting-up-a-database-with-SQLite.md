@@ -4,4 +4,9 @@
 DATABASE_TYPE=sqlite
 ```
 
+2. Migrate the database
+```bash
+python manage.py migrate
+```
+
 That's it!
